@@ -1,0 +1,18 @@
+{
+  "name": "maskin",
+  "displayName": "Maskin",
+  "version": "1.0.0",
+  "description": "Hire digital employees for specific jobs in Maskin. This plugin connects Cursor to your Maskin workspace and brings the Meeting Flow skills: meetings turned into tasks, decisions and follow-ups that get done.",
+  "author": {
+    "name": "Maskin",
+    "email": "ai@maskin.io"
+  },
+  "homepage": "https://maskin.io/?utm_source=cursor",
+  "repository": "https://github.com/sindre-ai/maskin-cursor-plugin",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.svg",
+  "keywords": ["maskin", "mcp", "meetings", "action-items", "follow-up", "digital-employees", "flows"],
+  "category": "productivity",
+  "tags": ["maskin", "mcp", "meetings", "flows"],
+  "mcpServers": "./mcp.json"
+}
